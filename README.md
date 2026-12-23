@@ -1,6 +1,6 @@
 ## Power BI Dashboard
 [Download the .pbix file](https://github.com/solankisaloni69788-oss/Zara-Retail-Analytics/releases/latest)
-# Zara Global Retail Analytics (Capstone Project 3)
+# Zara Global Retail Analytics (Capstone project)
 
 Analysis of 6.4 million transaction lines from 35 Zara stores in 7 countries (January 2023 to March 2025), to find which stores, products, discounts and customers drive profit.
 
